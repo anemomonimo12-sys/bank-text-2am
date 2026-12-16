@@ -1,6 +1,6 @@
 import os
 
-LINE = "ALERT 2:13 AM: $412 on eBay for vintage Beanie Babies. Balance: $19.03. I've started telling the other accounts we're just roommates now."
+LINE = "ALERT 2:31 AM: $198.99 on Amazon for a life-size cardboard Danny DeVito. Balance: $3.72. He's moving in. I'm moving out."
 
 def main():
     os.makedirs("/output", exist_ok=True)
